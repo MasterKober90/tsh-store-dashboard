@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T20:14:24+02:00",
+ "generated_at": "2026-12-10T18:18:54+00:00",
  "queue_total": 1480,
  "sent_total": 128,
  "sent_today": 140,
@@ -113,8 +113,361 @@
   "by_lang": {
    "en": 35,
    "ar": 15
-  }
+  },
+  "vendors": [
+   {
+    "vendor": "Trans Light Electricals LLC",
+    "country": "UAE",
+    "category": "Lighting",
+    "lang": "en",
+    "batch": "Batch4"
+   },
+   {
+    "vendor": "Ultramade Nutrition",
+    "country": "UAE",
+    "category": "Health & wellness",
+    "lang": "en",
+    "batch": "Batch4"
+   },
+   {
+    "vendor": "Vision Energy International",
+    "country": "UAE",
+    "category": "Sports & fitness",
+    "lang": "en",
+    "batch": "Batch4"
+   },
+   {
+    "vendor": "WAM International",
+    "country": "UAE",
+    "category": "Home appliances",
+    "lang": "en",
+    "batch": "Batch4"
+   },
+   {
+    "vendor": "WS Living",
+    "country": "UAE",
+    "category": "Furniture & home furniture",
+    "lang": "en",
+    "batch": "Batch4"
+   },
+   {
+    "vendor": "XO Tech Trading",
+    "country": "UAE",
+    "category": "Home appliances",
+    "lang": "en",
+    "batch": "Batch4"
+   },
+   {
+    "vendor": "Yealink Dubai",
+    "country": "UAE",
+    "category": "Electronics",
+    "lang": "en",
+    "batch": "Batch4"
+   },
+   {
+    "vendor": "Babeeni Vietnam Co., Ltd.",
+    "country": "Vietnam",
+    "category": "Baby & kids - hand-smocked children's clothing",
+    "lang": "en",
+    "batch": "Batch4"
+   },
+   {
+    "vendor": "CMC Corporation",
+    "country": "Vietnam",
+    "category": "Electronics - computer peripherals & networking equipment",
+    "lang": "en",
+    "batch": "Batch4"
+   },
+   {
+    "vendor": "Elmich JSC",
+    "country": "Vietnam",
+    "category": "Kitchenware & home goods - premium cookware",
+    "lang": "en",
+    "batch": "Batch4"
+   },
+   {
+    "vendor": "Everpia JSC",
+    "country": "Vietnam",
+    "category": "Bedding & textiles - bedding sets, mattresses, padding",
+    "lang": "en",
+    "batch": "Batch4"
+   },
+   {
+    "vendor": "FPT Technology",
+    "country": "Vietnam",
+    "category": "Electronics - computer equipment & peripherals",
+    "lang": "en",
+    "batch": "Batch4"
+   },
+   {
+    "vendor": "Finefix Hardware",
+    "country": "Vietnam",
+    "category": "Tools & hardware - screws, bolts, CNC hardware",
+    "lang": "en",
+    "batch": "Batch4"
+   },
+   {
+    "vendor": "Fusion Group Corporation",
+    "country": "Vietnam",
+    "category": "Pet food - pet food manufacturer & distributor, OEM/ODM",
+    "lang": "en",
+    "batch": "Batch4"
+   },
+   {
+    "vendor": "HAVIAS",
+    "country": "Vietnam",
+    "category": "Baby & kids - kids clothes manufacturing",
+    "lang": "en",
+    "batch": "Batch4"
+   },
+   {
+    "vendor": "Life Gift Vietnam Pharmaceuticals Co., Ltd.",
+    "country": "Vietnam",
+    "category": "Health & wellness - dietary supplements contract manufacturing",
+    "lang": "en",
+    "batch": "Batch4"
+   },
+   {
+    "vendor": "Long Thinh Stationery (TMDV XNK Long Thinh Co., Ltd.)",
+    "country": "Vietnam",
+    "category": "Office & school supplies - office supplies & stationery",
+    "lang": "en",
+    "batch": "Batch4"
+   },
+   {
+    "vendor": "MEE Vietnam JSC",
+    "country": "Vietnam",
+    "category": "Toys & games - wooden toys & crafts",
+    "lang": "en",
+    "batch": "Batch4"
+   },
+   {
+    "vendor": "Malloca Vietnam",
+    "country": "Vietnam",
+    "category": "Home appliances - premium kitchen appliances",
+    "lang": "en",
+    "batch": "Batch4"
+   },
+   {
+    "vendor": "Mediwell",
+    "country": "Vietnam",
+    "category": "Sports & fitness - sports science & fitness equipment",
+    "lang": "en",
+    "batch": "Batch4"
+   },
+   {
+    "vendor": "Nam Hoa Toys (Nam Hoa Trading & Production Corp)",
+    "country": "Vietnam",
+    "category": "Toys & games - wooden toys, household, furniture",
+    "lang": "en",
+    "batch": "Batch4"
+   },
+   {
+    "vendor": "Nghia Son",
+    "country": "Vietnam",
+    "category": "Furniture - wooden furniture manufacturing & export",
+    "lang": "en",
+    "batch": "Batch4"
+   },
+   {
+    "vendor": "Phong Phu Corporation",
+    "country": "Vietnam",
+    "category": "Bedding & textiles - towels, bedding, bathrobes",
+    "lang": "en",
+    "batch": "Batch4"
+   },
+   {
+    "vendor": "QA Furniture",
+    "country": "Vietnam",
+    "category": "Furniture - teak wood furniture, export",
+    "lang": "en",
+    "batch": "Batch4"
+   },
+   {
+    "vendor": "Rang Dong",
+    "country": "Vietnam",
+    "category": "Lighting - LED lamps & lighting solutions",
+    "lang": "en",
+    "batch": "Batch4"
+   },
+   {
+    "vendor": "Seivina Import Export Co., Ltd.",
+    "country": "Vietnam",
+    "category": "Daily essentials / FMCG - FMCG wholesale & export",
+    "lang": "en",
+    "batch": "Batch4"
+   },
+   {
+    "vendor": "Sorbus Vietnam (Sorbus VN Co., Ltd.)",
+    "country": "Vietnam",
+    "category": "Health & wellness - dietary supplements distribution",
+    "lang": "en",
+    "batch": "Batch4"
+   },
+   {
+    "vendor": "Tan Phuoc Furniture (Tan Phuoc Co., Ltd.)",
+    "country": "Vietnam",
+    "category": "Baby & kids - baby/children's wooden furniture",
+    "lang": "en",
+    "batch": "Batch4"
+   },
+   {
+    "vendor": "Thanh Cong Handicraft Export Co., Ltd.",
+    "country": "Vietnam",
+    "category": "Toys & games - rattan toys, kitchenware, home decor",
+    "lang": "en",
+    "batch": "Batch4"
+   },
+   {
+    "vendor": "The Pet Vietnam",
+    "country": "Vietnam",
+    "category": "Pet food - fresh pet food brand (pate)",
+    "lang": "en",
+    "batch": "Batch4"
+   },
+   {
+    "vendor": "Thien Long Group",
+    "country": "Vietnam",
+    "category": "Office & school supplies - stationery manufacturer",
+    "lang": "en",
+    "batch": "Batch4"
+   },
+   {
+    "vendor": "Thorakao (Lan Hao Cosmetics Production Co., Ltd.)",
+    "country": "Vietnam",
+    "category": "Beauty & cosmetics - herbal cosmetics brand",
+    "lang": "en",
+    "batch": "Batch4"
+   },
+   {
+    "vendor": "Tomate Vietnam",
+    "country": "Vietnam",
+    "category": "Home appliances - induction cooktops, hoods, ovens",
+    "lang": "en",
+    "batch": "Batch4"
+   },
+   {
+    "vendor": "Truong Thanh Furniture Corporation (TTF)",
+    "country": "Vietnam",
+    "category": "Furniture - indoor/outdoor wooden furniture, kitchen cabinetry",
+    "lang": "en",
+    "batch": "Batch4"
+   },
+   {
+    "vendor": "VinaFor Saigon JSC",
+    "country": "Vietnam",
+    "category": "Furniture - outdoor teak/acacia furniture",
+    "lang": "en",
+    "batch": "Batch4"
+   },
+   {
+    "vendor": "Agatex / HeartnSoul",
+    "country": "Egypt",
+    "category": "Sports & fitness",
+    "lang": "ar",
+    "batch": "Batch4"
+   },
+   {
+    "vendor": "Al Cazar Fine Woods",
+    "country": "Egypt",
+    "category": "Furniture & home furniture",
+    "lang": "ar",
+    "batch": "Batch4"
+   },
+   {
+    "vendor": "Alamein Furniture Production Co.",
+    "country": "Egypt",
+    "category": "Furniture & home furniture",
+    "lang": "ar",
+    "batch": "Batch4"
+   },
+   {
+    "vendor": "Apex Furniture",
+    "country": "Egypt",
+    "category": "Furniture & home furniture",
+    "lang": "ar",
+    "batch": "Batch4"
+   },
+   {
+    "vendor": "El Brolosy Co. (Elbrolosyco)",
+    "country": "Egypt",
+    "category": "Bedding & textiles",
+    "lang": "ar",
+    "batch": "Batch4"
+   },
+   {
+    "vendor": "El Gamal Textile Co.",
+    "country": "Egypt",
+    "category": "Bedding & textiles",
+    "lang": "ar",
+    "batch": "Batch4"
+   },
+   {
+    "vendor": "El-Safa Manufacturer for Stationery & Office Products",
+    "country": "Egypt",
+    "category": "Office & school supplies",
+    "lang": "ar",
+    "batch": "Batch4"
+   },
+   {
+    "vendor": "Elsewedy Misr",
+    "country": "Egypt",
+    "category": "Lighting",
+    "lang": "ar",
+    "batch": "Batch4"
+   },
+   {
+    "vendor": "Fresh Electric for Home Appliances",
+    "country": "Egypt",
+    "category": "Home appliances",
+    "lang": "ar",
+    "batch": "Batch4"
+   },
+   {
+    "vendor": "Haier Egypt",
+    "country": "Egypt",
+    "category": "Home appliances",
+    "lang": "ar",
+    "batch": "Batch4"
+   },
+   {
+    "vendor": "Happy Tails Egypt",
+    "country": "Egypt",
+    "category": "Pet food",
+    "lang": "ar",
+    "batch": "Batch4"
+   },
+   {
+    "vendor": "K Care Cosmetics",
+    "country": "Egypt",
+    "category": "Beauty & cosmetics",
+    "lang": "ar",
+    "batch": "Batch4"
+   },
+   {
+    "vendor": "MB Engineering Group",
+    "country": "Egypt",
+    "category": "Tools & hardware",
+    "lang": "ar",
+    "batch": "Batch4"
+   },
+   {
+    "vendor": "Metwally El Eraky Group",
+    "country": "Egypt",
+    "category": "Furniture & home furniture",
+    "lang": "ar",
+    "batch": "Batch4"
+   },
+   {
+    "vendor": "Mobaco Cottons",
+    "country": "Egypt",
+    "category": "Fashion / clothing",
+    "lang": "ar",
+    "batch": "Batch4"
+   }
+  ]
  },
+ "last_send": {},
  "queue": [
   {
    "vendor": "Trans Light Electricals LLC",
