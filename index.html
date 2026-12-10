@@ -21,6 +21,9 @@
   .sub{color:#c7d2ea;font-size:14px;margin-top:4px}
   .updated{margin-inline-start:auto;text-align:end;font-size:13px;color:#c7d2ea}
   .updated b{color:#fff}
+  .live{display:inline-flex;align-items:center;gap:6px;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.25);padding:4px 12px;border-radius:20px;font-size:12px;font-weight:700;color:#fff}
+  .dot{width:8px;height:8px;border-radius:50%;background:#22c55e;animation:pulse 1.6s infinite}
+  @keyframes pulse{0%{box-shadow:0 0 0 0 rgba(34,197,94,.7)}70%{box-shadow:0 0 0 7px rgba(34,197,94,0)}100%{box-shadow:0 0 0 0 rgba(34,197,94,0)}}
   .kpis{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;margin:18px 0}
   .kpi{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 14px}
   .kpi .n{font-size:30px;font-weight:800;line-height:1}
@@ -40,9 +43,15 @@
   .pill.wait{background:#fef3c7;color:#92400e}
   .pill.none{background:#e5e7eb;color:#374151}
   .actions{display:flex;gap:10px;flex-wrap:wrap}
-  .btn{display:inline-block;padding:11px 18px;border-radius:10px;text-decoration:none;font-weight:700;font-size:14px;color:#fff;background:var(--pink)}
-  .btn.navy{background:var(--navy)} .btn.gold{background:#eab308;color:#1c2440}
+  .btn{display:inline-block;padding:12px 20px;border-radius:10px;text-decoration:none;font-weight:700;font-size:14px;color:#fff;background:var(--green);cursor:pointer;border:none;font-family:inherit}
+  .btn.red{background:var(--red)} .btn.navy{background:var(--navy)}
   .btn.ghost{background:#eef1f7;color:var(--navy)}
+  .tabs{display:flex;gap:8px;margin-bottom:12px}
+  .tabs button{padding:8px 18px;border:1px solid var(--line);background:#fff;border-radius:20px;cursor:pointer;font-family:inherit;font-weight:700}
+  .tabs button.on{background:var(--navy);color:#fff;border-color:var(--navy)}
+  .design-box{max-height:620px;overflow:auto;border:1px solid var(--line);border-radius:12px;background:#f8f9fc}
+  .design-box img{width:100%;display:block}
+  .scroll-list{max-height:320px;overflow:auto;border:1px solid var(--line);border-radius:10px}
   table{width:100%;border-collapse:collapse;font-size:13px}
   th,td{padding:9px 8px;border-bottom:1px solid var(--line);text-align:start}
   th{color:var(--muted);font-size:12px}
@@ -65,7 +74,10 @@
       <h1>لوحة تحكم حملة الفيندورز</h1>
       <div class="sub">TSH Store — Vendor Outreach Dashboard · دعوة التجار للانضمام كبائعين</div>
     </div>
-    <div class="updated">آخر تحديث<br><b id="updated">…</b></div>
+    <div class="updated">
+      <span class="live"><span class="dot"></span> مباشر · يتحدث كل دقيقة</span><br><br>
+      آخر تحديث<br><b id="updated">…</b>
+    </div>
   </div>
 </header>
 
@@ -80,6 +92,32 @@
       <div class="kpi pink"><div class="n" id="k-next">–</div><div class="l">الدفعة الجاية</div></div>
     </section>
 
+    <section class="card">
+      <h2>✉️ شكل الإيميل اللي بيتبعت <span class="muted" style="font-weight:400">— الديزاين v3، ده اللي الفيندور هيشوفه</span></h2>
+      <div class="tabs">
+        <button id="tab-ar" class="on" onclick="showDesign('ar')">العربي</button>
+        <button id="tab-en" onclick="showDesign('en')">English</button>
+      </div>
+      <div class="design-box"><img id="design-img" src="preview-ar.png" alt="Email design preview"></div>
+    </section>
+
+    <section class="card">
+      <h2>📩 الدفعة الجاية <span id="approval-pill"></span></h2>
+      <div id="next-batch" class="muted" style="margin-bottom:12px"></div>
+      <div id="last-send" class="muted" style="margin-bottom:12px"></div>
+      <div class="scroll-list">
+        <table>
+          <thead><tr><th>الشركة</th><th>الدولة</th><th>اللغة</th></tr></thead>
+          <tbody id="next-rows"></tbody>
+        </table>
+      </div>
+      <div class="actions" style="margin-top:14px">
+        <button class="btn" id="btn-approve">✅ أوافق — ابعت الدفعة دي</button>
+        <button class="btn red" id="btn-reject">❌ أرفض الدفعة دي</button>
+      </div>
+      <p class="muted">الموافقة من هنا بتتنفذ خلال دقيقة — الإرسال بيبدأ على طول من غير ما تروح تليجرام. لو في دفعة مستنية التنفيذ دلوقتي، الموافقة الجديدة مش هتتاخد عشان مايتبعتش مرتين.</p>
+    </section>
+
     <div class="grid">
       <section class="card">
         <h2>📊 الفايدة حسب الدولة (المتبقي)</h2>
@@ -92,22 +130,6 @@
         <div id="batches"></div>
       </section>
     </div>
-
-    <section class="card">
-      <h2>📩 الدفعة الجاية <span id="approval-pill"></span></h2>
-      <div id="next-batch" class="muted"></div>
-    </section>
-
-    <section class="card">
-      <h2>⚡ إجراءات سريعة</h2>
-      <p class="muted">الأزرار دي بتفتح بوت التليجرام — الموافقة والإرسال بيتم من هناك.</p>
-      <div class="actions">
-        <a class="btn" href="https://t.me/Abo_ElAnwar_TSH_bot" target="_blank" rel="noopener">فتح البوت على تليجرام</a>
-        <a class="btn navy" href="https://t.me/Abo_ElAnwar_TSH_bot" target="_blank" rel="noopener">معاينة الدفعة /preview</a>
-        <a class="btn gold" href="https://t.me/Abo_ElAnwar_TSH_bot" target="_blank" rel="noopener">موافقة /approve</a>
-        <a class="btn ghost" href="https://t.me/Abo_ElAnwar_TSH_bot" target="_blank" rel="noopener">الحالة /status</a>
-      </div>
-    </section>
 
     <section class="card">
       <h2>📋 قايمة الفيندورز المتبقيين (<span id="q-total"></span>)</h2>
@@ -132,11 +154,12 @@
     </section>
   </div>
 </main>
-<footer>TSH Store Vendor Outreach · البيانات بتتحدث تلقائياً من الحملة · الديزاين v3</footer>
+<footer>TSH Store Vendor Outreach · البيانات بتتحدث تلقائياً كل دقيقة من الحملة · الديزاين v3</footer>
 
 <script>
 const LANG_NAMES = {ar:"عربي", en:"إنجليزي", zh:"صيني", ja:"ياباني", ko:"كوري"};
 const PAGE = 50;
+const ISSUE_BASE = "https://github.com/MasterKober90/tsh-store-dashboard/issues/new";
 let DATA = null, filtered = [], page = 0;
 
 function el(id){ return document.getElementById(id); }
@@ -145,6 +168,11 @@ function barRows(list, max){
     const pct = max ? Math.round(n/max*100) : 0;
     return `<div class="bar-row"><span class="nm">${name}</span><span class="bar"><i style="width:${pct}%"></i></span><span class="ct">${n}</span></div>`;
   }).join("");
+}
+function showDesign(lang){
+  el("design-img").src = lang === "ar" ? "preview-ar.png" : "preview-en.png";
+  el("tab-ar").classList.toggle("on", lang === "ar");
+  el("tab-en").classList.toggle("on", lang === "en");
 }
 function render(){
   const d = DATA;
@@ -173,20 +201,29 @@ function render(){
   const nbL = Object.entries(nb.by_lang).map(([k,n])=>`${LANG_NAMES[k]||k} ${n}`).join("، ");
   el("next-batch").innerHTML =
     `الدفعة الجاية <b>${nb.total}</b> فيندور — ${nbC}<br>اللغات: ${nbL}` +
-    (ap.status === "pending" ? `<br>الحالة: دفعة ${ap.count} فيندور مستنية التنفيذ (${ap.source === "telegram-instant" ? "إرسال فوري" : "موافقة"})` : "");
+    (ap.status === "pending" ? `<br>الحالة: دفعة ${ap.count} فيندور مستنية التنفيذ (${ap.source === "telegram-instant" ? "إرسال فوري" : ap.source === "dashboard" ? "موافقة من الداشبورد" : "موافقة"})` : "");
+  const ls = d.last_send || {};
+  el("last-send").innerHTML = ls.date
+    ? `آخر إرسال: <b>${ls.date}</b> — وصل لـ <b>${ls.count}</b> فيندور.`
+    : "";
+  el("next-rows").innerHTML = (nb.vendors || []).map(v =>
+    `<tr><td class="en">${v.vendor}</td><td>${v.country}</td>` +
+    `<td><span class="lang-tag">${LANG_NAMES[v.lang]||v.lang}</span></td></tr>`).join("")
+    || '<tr><td colspan="3" class="muted">القايمة خلصت.</td></tr>';
   el("q-total").textContent = d.queue_total.toLocaleString("ar-EG");
   el("sent").innerHTML = d.sent_recent.length
     ? d.sent_recent.map(s=>`<div class="bar-row"><span class="nm" style="width:auto;flex:1">${s.vendor} — ${s.country}</span><span class="muted">${s.date||""}</span></div>`).join("")
     : '<p class="muted">لسه مفيش سجل إرسال ظاهر هنا.</p>';
-  applyFilter();
+  applyFilter(true);
 }
-function applyFilter(){
+function applyFilter(keepPage){
   const term = el("q").value.trim().toLowerCase();
   filtered = !term ? DATA.queue : DATA.queue.filter(v =>
     (v.vendor||"").toLowerCase().includes(term) ||
     (v.country||"").toLowerCase().includes(term) ||
     (v.category||"").toLowerCase().includes(term));
-  page = 0; drawPage();
+  if (!keepPage) page = 0;
+  drawPage();
 }
 function drawPage(){
   const total = Math.max(1, Math.ceil(filtered.length / PAGE));
@@ -199,14 +236,31 @@ function drawPage(){
     || '<tr><td colspan="5" class="muted">مفيش نتائج مطابقة.</td></tr>';
   el("page-info").textContent = `صفحة ${page+1} من ${total} — ${filtered.length.toLocaleString("ar-EG")} فيندور`;
 }
-el("q").addEventListener("input", applyFilter);
+function issueUrl(kind){
+  const d = DATA, nb = d.next_batch;
+  const title = kind === "approve" ? "APPROVE next batch" : "REJECT next batch";
+  const body = (kind === "approve"
+    ? "أوافق على إرسال الدفعة الجاية من الداشبورد.\n"
+    : "أرفض إرسال الدفعة الجاية من الداشبورد — مش هيتبعت حاجة.\n")
+    + `الدفعة: ${nb.total} فيندور (${Object.entries(nb.by_country).map(([c,n])=>c+" "+n).join(", ")})\n`
+    + `وقت الطلب: ${new Date().toISOString()}\n`
+    + `بيانات الداشبورد وقت الطلب: ${d.generated_at}`;
+  return ISSUE_BASE + "?title=" + encodeURIComponent(title) + "&body=" + encodeURIComponent(body);
+}
+el("q").addEventListener("input", ()=>applyFilter(false));
 el("prev").addEventListener("click", ()=>{ page--; drawPage(); });
 el("next").addEventListener("click", ()=>{ page++; drawPage(); });
+el("btn-approve").addEventListener("click", ()=>{ window.open(issueUrl("approve"), "_blank"); });
+el("btn-reject").addEventListener("click", ()=>{ window.open(issueUrl("reject"), "_blank"); });
 
-fetch("data.json", {cache:"no-store"})
-  .then(r => { if(!r.ok) throw new Error("HTTP "+r.status); return r.json(); })
-  .then(d => { DATA = d; el("loading").style.display = "none"; el("app").style.display = "block"; render(); })
-  .catch(e => { el("loading").textContent = "مقدرتش أحمل بيانات الحملة دلوقتي (" + e.message + ") — جرّب تحديث الصفحة."; });
+function load(){
+  return fetch("data.json", {cache:"no-store"})
+    .then(r => { if(!r.ok) throw new Error("HTTP "+r.status); return r.json(); })
+    .then(d => { DATA = d; el("loading").style.display = "none"; el("app").style.display = "block"; render(); })
+    .catch(e => { el("loading").textContent = "مقدرتش أحمل بيانات الحملة دلوقتي (" + e.message + ") — جرّب تحديث الصفحة."; });
+}
+load();
+setInterval(load, 60000);
 </script>
 </body>
 </html>
